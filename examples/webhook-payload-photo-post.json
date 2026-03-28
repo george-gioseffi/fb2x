@@ -1,0 +1,29 @@
+{
+  "object": "page",
+  "entry": [
+    {
+      "id": "YOUR_PAGE_ID",
+      "time": 1711612800,
+      "changes": [
+        {
+          "field": "feed",
+          "value": {
+            "item": "photo",
+            "post_id": "YOUR_PAGE_ID_987654321098765",
+            "verb": "add",
+            "published": 1,
+            "created_time": 1711612800,
+            "message": "A picture is worth a thousand words! 📸\n\nTag someone who needs to see this.",
+            "photos": [
+              "https://example.com/photo.jpg"
+            ],
+            "from": {
+              "id": "YOUR_PAGE_ID",
+              "name": "Your Page Name"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

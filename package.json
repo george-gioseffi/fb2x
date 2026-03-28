@@ -1,0 +1,50 @@
+{
+  "name": "fb2x",
+  "version": "1.0.0",
+  "description": "Open-source bot that automatically cross-posts from Facebook Pages to X/Twitter",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "rimraf dist && tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "docker:build": "docker build -t fb2x .",
+    "docker:run": "docker run --env-file .env -p 3000:3000 -v fb2x-data:/app/data fb2x"
+  },
+  "keywords": [
+    "facebook",
+    "twitter",
+    "x",
+    "bot",
+    "automation",
+    "cross-posting",
+    "webhook",
+    "social-media",
+    "open-source",
+    "fastify",
+    "typescript"
+  ],
+  "license": "MIT",
+  "private": false,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "axios": "^1.14.0",
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^17.3.1",
+    "fastify": "^5.8.4",
+    "fastify-raw-body": "^5.0.0",
+    "pino": "^10.3.1",
+    "twitter-api-v2": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.5.0",
+    "rimraf": "^6.1.3",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}

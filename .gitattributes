@@ -1,2 +1,16 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Explicitly declare text files
+*.ts text
+*.json text
+*.md text
+*.sh text eol=lf
+*.yml text
+*.yaml text
+
+# Declare binary files
+*.db binary
+*.png binary
+*.jpg binary
+*.jpeg binary
