@@ -25,13 +25,15 @@ Facebook Page ──webhook──▶ fb2x ──tweet──▶ X/Twitter
                      SQLite (state)
 ```
 
+> **Status:** early but functional. The core cross-posting flow works end to end, but there is no automated test suite yet — see [Testing](#testing) for the manual checks I use.
+
 ## Why fb2x?
 
 - **Zero manual effort** — Publish on Facebook, it appears on X automatically
 - **Self-hosted** — Your credentials never leave your server
 - **Open-source** — MIT licensed, no tracking, no vendor lock-in
 - **One-command deploy** — Docker image with health checks, graceful shutdown, and auto-restart
-- **Production-grade** — Deduplication, retry logic, transient error handling, structured logging
+- **Reliability built in** — Deduplication, retry logic, transient error handling, structured logging
 
 ## Use cases
 
@@ -81,7 +83,7 @@ Facebook Page ──webhook──▶ fb2x ──tweet──▶ X/Twitter
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fb2x.git
+git clone https://github.com/george-gioseffi/fb2x.git
 cd fb2x
 npm install
 cp .env.example .env
@@ -312,7 +314,7 @@ curl -X POST http://localhost:3000/admin/retry \
 Works with any provider (DigitalOcean, Hetzner, Linode, OVH, etc.).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fb2x.git && cd fb2x
+git clone https://github.com/george-gioseffi/fb2x.git && cd fb2x
 cp .env.example .env && nano .env   # fill in values + NODE_ENV=production
 
 docker build -t fb2x .
